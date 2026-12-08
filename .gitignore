@@ -1,0 +1,13 @@
+# secrets: never commit
+keys/
+*.p8
+*.pem
+.env
+
+# local environment and generated files
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+logs/
+*.egg-info/

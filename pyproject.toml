@@ -1,0 +1,19 @@
+[project]
+name = "docops-snowflake-mcp"
+version = "0.1.0"
+description = "Read-only MCP server that answers document-approval KPI questions from Snowflake"
+requires-python = ">=3.10"
+dependencies = ["mcp>=2.3", "snowflake-connector-python>=3.12"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["docops"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]

@@ -1,0 +1,401 @@
+doc_id,title,department,doc_type,submitted_at,due_date,approved_at,status,review_cycles
+DOC-0001,Protocol 1,Quality,Protocol,2025-07-07,2025-07-29,2025-07-16,approved,1
+DOC-0002,Label 2,Quality,Label,2025-11-17,2025-12-03,2025-11-24,approved,2
+DOC-0003,Safety Report 3,Regulatory Affairs,Safety Report,2025-12-02,2025-12-16,2025-12-20,approved,1
+DOC-0004,SOP 4,Medical Writing,SOP,2025-08-26,2025-09-23,2025-09-14,approved,1
+DOC-0005,Label 5,Regulatory Affairs,Label,2025-10-17,2025-11-10,2025-10-27,approved,1
+DOC-0006,Protocol 6,Pharmacovigilance,Protocol,2025-07-24,2025-08-19,2025-08-13,approved,1
+DOC-0007,Protocol 7,Pharmacovigilance,Protocol,2025-10-26,2025-11-12,,rejected,3
+DOC-0008,Safety Report 8,Quality,Safety Report,2025-10-01,2025-10-21,2025-10-08,approved,1
+DOC-0009,Protocol 9,Pharmacovigilance,Protocol,2025-08-29,2025-09-15,2025-09-12,approved,1
+DOC-0010,Clinical Study Report 10,Pharmacovigilance,Clinical Study Report,2025-10-03,2025-10-28,2025-10-22,approved,1
+DOC-0011,Label 11,Quality,Label,2025-07-19,2025-08-07,2025-07-29,approved,3
+DOC-0012,Label 12,Pharmacovigilance,Label,2025-12-24,2026-01-14,,in_review,1
+DOC-0013,Clinical Study Report 13,Clinical,Clinical Study Report,2025-07-09,2025-08-02,2025-07-17,approved,3
+DOC-0014,Label 14,Regulatory Affairs,Label,2025-11-05,2025-12-01,,in_review,1
+DOC-0015,Clinical Study Report 15,Pharmacovigilance,Clinical Study Report,2025-09-02,2025-09-24,2025-09-15,approved,1
+DOC-0016,Investigator Brochure 16,CMC,Investigator Brochure,2025-08-26,2025-09-13,2025-09-03,approved,1
+DOC-0017,Clinical Study Report 17,Clinical,Clinical Study Report,2025-12-08,2025-12-27,2025-12-21,approved,1
+DOC-0018,SOP 18,CMC,SOP,2025-11-30,2025-12-28,2025-12-15,approved,1
+DOC-0019,Label 19,Clinical,Label,2025-07-30,2025-08-21,2025-08-11,approved,3
+DOC-0020,SOP 20,Regulatory Affairs,SOP,2025-07-01,2025-07-23,,rejected,2
+DOC-0021,Investigator Brochure 21,Quality,Investigator Brochure,2025-12-11,2026-01-10,2025-12-20,approved,2
+DOC-0022,Safety Report 22,Medical Writing,Safety Report,2025-07-01,2025-07-25,2025-07-09,approved,1
+DOC-0023,Clinical Study Report 23,Pharmacovigilance,Clinical Study Report,2025-07-15,2025-08-05,,in_review,3
+DOC-0024,Safety Report 24,Clinical,Safety Report,2025-08-02,2025-08-20,2025-08-17,approved,3
+DOC-0025,Safety Report 25,Regulatory Affairs,Safety Report,2025-12-24,2026-01-13,,in_review,1
+DOC-0026,Investigator Brochure 26,Quality,Investigator Brochure,2025-10-21,2025-11-20,2025-10-31,approved,3
+DOC-0027,Safety Report 27,Clinical,Safety Report,2025-11-19,2025-12-10,2025-11-26,approved,2
+DOC-0028,Protocol 28,Regulatory Affairs,Protocol,2025-07-09,2025-08-02,2025-07-19,approved,1
+DOC-0029,Clinical Study Report 29,CMC,Clinical Study Report,2025-11-16,2025-12-04,2025-12-02,approved,1
+DOC-0030,SOP 30,Regulatory Affairs,SOP,2025-10-13,2025-11-02,2025-10-30,approved,1
+DOC-0031,SOP 31,CMC,SOP,2025-10-28,2025-11-12,2025-11-14,approved,3
+DOC-0032,Investigator Brochure 32,Quality,Investigator Brochure,2025-07-28,2025-08-18,2025-08-12,approved,3
+DOC-0033,Investigator Brochure 33,Regulatory Affairs,Investigator Brochure,2025-10-27,2025-11-17,,in_review,1
+DOC-0034,Protocol 34,Medical Writing,Protocol,2025-07-13,2025-07-27,,rejected,1
+DOC-0035,SOP 35,Regulatory Affairs,SOP,2025-11-02,2025-12-01,2025-11-15,approved,1
+DOC-0036,SOP 36,Regulatory Affairs,SOP,2025-07-01,2025-07-27,2025-07-20,approved,1
+DOC-0037,SOP 37,Pharmacovigilance,SOP,2025-12-26,2026-01-24,,in_review,2
+DOC-0038,Label 38,Medical Writing,Label,2025-11-16,2025-12-01,2025-11-23,approved,3
+DOC-0039,Safety Report 39,Medical Writing,Safety Report,2025-08-10,2025-08-25,,rejected,1
+DOC-0040,Safety Report 40,Clinical,Safety Report,2025-07-18,2025-08-08,2025-08-03,approved,2
+DOC-0041,Protocol 41,Medical Writing,Protocol,2025-10-16,2025-11-15,2025-10-27,approved,3
+DOC-0042,Investigator Brochure 42,Regulatory Affairs,Investigator Brochure,2025-10-10,2025-10-28,2025-10-21,approved,1
+DOC-0043,Protocol 43,Clinical,Protocol,2025-10-26,2025-11-12,2025-11-05,approved,1
+DOC-0044,Investigator Brochure 44,Regulatory Affairs,Investigator Brochure,2025-07-18,2025-08-08,2025-07-27,approved,1
+DOC-0045,Label 45,Medical Writing,Label,2025-09-16,2025-10-16,2025-10-06,approved,1
+DOC-0046,Protocol 46,Quality,Protocol,2025-08-04,2025-08-26,2025-08-12,approved,1
+DOC-0047,Investigator Brochure 47,Regulatory Affairs,Investigator Brochure,2025-09-11,2025-10-01,2025-09-21,approved,1
+DOC-0048,Safety Report 48,Pharmacovigilance,Safety Report,2025-11-03,2025-11-25,,in_review,3
+DOC-0049,Protocol 49,Pharmacovigilance,Protocol,2025-07-01,2025-07-25,2025-07-18,approved,1
+DOC-0050,Label 50,Regulatory Affairs,Label,2025-10-22,2025-11-18,2025-10-30,approved,2
+DOC-0051,Protocol 51,Medical Writing,Protocol,2025-10-03,2025-10-21,2025-10-10,approved,1
+DOC-0052,Investigator Brochure 52,Clinical,Investigator Brochure,2025-08-23,2025-09-13,2025-09-04,approved,1
+DOC-0053,Safety Report 53,CMC,Safety Report,2025-08-09,2025-08-30,,in_review,1
+DOC-0054,Protocol 54,CMC,Protocol,2025-08-15,2025-09-08,2025-08-28,approved,1
+DOC-0055,Clinical Study Report 55,Quality,Clinical Study Report,2025-09-07,2025-09-26,2025-09-15,approved,2
+DOC-0056,Clinical Study Report 56,CMC,Clinical Study Report,2025-08-21,2025-09-18,2025-09-10,approved,1
+DOC-0057,Clinical Study Report 57,Regulatory Affairs,Clinical Study Report,2025-07-07,2025-07-27,2025-07-18,approved,1
+DOC-0058,Investigator Brochure 58,Pharmacovigilance,Investigator Brochure,2025-12-12,2026-01-11,,in_review,1
+DOC-0059,Protocol 59,Clinical,Protocol,2025-09-05,2025-09-24,2025-09-16,approved,3
+DOC-0060,Label 60,Pharmacovigilance,Label,2025-09-19,2025-10-16,2025-10-04,approved,2
+DOC-0061,Protocol 61,Pharmacovigilance,Protocol,2025-12-29,2026-01-25,,in_review,1
+DOC-0062,Label 62,Quality,Label,2025-12-19,2026-01-08,2025-12-27,approved,1
+DOC-0063,Safety Report 63,Pharmacovigilance,Safety Report,2025-09-19,2025-10-06,2025-09-30,approved,1
+DOC-0064,SOP 64,Quality,SOP,2025-09-22,2025-10-18,2025-10-07,approved,3
+DOC-0065,SOP 65,Quality,SOP,2025-12-21,2026-01-09,,in_review,2
+DOC-0066,Investigator Brochure 66,Pharmacovigilance,Investigator Brochure,2025-08-23,2025-09-19,2025-09-08,approved,1
+DOC-0067,SOP 67,CMC,SOP,2025-10-22,2025-11-11,2025-11-10,approved,1
+DOC-0068,Clinical Study Report 68,Quality,Clinical Study Report,2025-12-16,2026-01-01,,in_review,1
+DOC-0069,Protocol 69,Pharmacovigilance,Protocol,2025-08-30,2025-09-22,2025-09-09,approved,2
+DOC-0070,SOP 70,Regulatory Affairs,SOP,2025-12-04,2025-12-20,2025-12-21,approved,1
+DOC-0071,Label 71,Quality,Label,2025-10-07,2025-11-05,2025-10-16,approved,1
+DOC-0072,Protocol 72,Clinical,Protocol,2025-10-17,2025-11-07,2025-11-04,approved,1
+DOC-0073,Safety Report 73,Clinical,Safety Report,2025-09-02,2025-09-19,2025-09-21,approved,1
+DOC-0074,Safety Report 74,Medical Writing,Safety Report,2025-11-30,2025-12-24,,rejected,1
+DOC-0075,Safety Report 75,Quality,Safety Report,2025-10-18,2025-11-15,,in_review,1
+DOC-0076,Investigator Brochure 76,CMC,Investigator Brochure,2025-09-02,2025-09-24,2025-09-17,approved,1
+DOC-0077,Investigator Brochure 77,Regulatory Affairs,Investigator Brochure,2025-10-21,2025-11-06,2025-10-31,approved,1
+DOC-0078,Safety Report 78,Pharmacovigilance,Safety Report,2025-07-21,2025-08-08,2025-08-03,approved,1
+DOC-0079,Clinical Study Report 79,Quality,Clinical Study Report,2025-07-17,2025-08-13,2025-08-01,approved,2
+DOC-0080,SOP 80,Regulatory Affairs,SOP,2025-10-08,2025-10-22,,in_review,1
+DOC-0081,Protocol 81,CMC,Protocol,2025-09-29,2025-10-22,2025-10-19,approved,1
+DOC-0082,Safety Report 82,CMC,Safety Report,2025-11-17,2025-12-08,2025-11-28,approved,1
+DOC-0083,SOP 83,Clinical,SOP,2025-09-25,2025-10-21,2025-10-15,approved,1
+DOC-0084,Safety Report 84,Regulatory Affairs,Safety Report,2025-11-14,2025-11-28,,in_review,1
+DOC-0085,Protocol 85,Clinical,Protocol,2025-12-12,2026-01-08,2025-12-26,approved,3
+DOC-0086,Investigator Brochure 86,CMC,Investigator Brochure,2025-08-24,2025-09-21,2025-09-12,approved,1
+DOC-0087,SOP 87,Pharmacovigilance,SOP,2025-09-03,2025-09-19,2025-09-21,approved,1
+DOC-0088,Clinical Study Report 88,Pharmacovigilance,Clinical Study Report,2025-12-14,2025-12-30,,in_review,2
+DOC-0089,Clinical Study Report 89,Regulatory Affairs,Clinical Study Report,2025-07-06,2025-07-24,2025-07-20,approved,1
+DOC-0090,Clinical Study Report 90,Medical Writing,Clinical Study Report,2025-10-28,2025-11-19,2025-11-06,approved,1
+DOC-0091,Label 91,Quality,Label,2025-07-30,2025-08-18,,rejected,3
+DOC-0092,Label 92,Medical Writing,Label,2025-10-05,2025-10-31,,in_review,2
+DOC-0093,Label 93,Clinical,Label,2025-09-16,2025-10-03,2025-10-02,approved,1
+DOC-0094,Safety Report 94,Pharmacovigilance,Safety Report,2025-10-18,2025-11-12,2025-11-12,approved,1
+DOC-0095,SOP 95,CMC,SOP,2025-07-28,2025-08-24,,rejected,1
+DOC-0096,Label 96,CMC,Label,2025-08-09,2025-09-05,2025-08-24,approved,1
+DOC-0097,Safety Report 97,Pharmacovigilance,Safety Report,2025-11-15,2025-12-14,2025-12-13,approved,1
+DOC-0098,Investigator Brochure 98,Pharmacovigilance,Investigator Brochure,2025-09-01,2025-09-17,2025-09-15,approved,3
+DOC-0099,Safety Report 99,Medical Writing,Safety Report,2025-12-19,2026-01-14,,in_review,1
+DOC-0100,SOP 100,Regulatory Affairs,SOP,2025-08-24,2025-09-18,2025-09-05,approved,1
+DOC-0101,Label 101,Medical Writing,Label,2025-09-09,2025-09-23,2025-09-19,approved,3
+DOC-0102,Safety Report 102,CMC,Safety Report,2025-08-31,2025-09-29,2025-09-14,approved,1
+DOC-0103,Protocol 103,Clinical,Protocol,2025-09-14,2025-10-05,2025-09-24,approved,1
+DOC-0104,Investigator Brochure 104,Medical Writing,Investigator Brochure,2025-10-30,2025-11-29,2025-11-17,approved,1
+DOC-0105,Label 105,Pharmacovigilance,Label,2025-10-25,2025-11-16,2025-11-12,approved,2
+DOC-0106,Protocol 106,Pharmacovigilance,Protocol,2025-11-15,2025-12-04,2025-12-11,approved,1
+DOC-0107,Safety Report 107,Quality,Safety Report,2025-11-12,2025-12-05,,rejected,2
+DOC-0108,Clinical Study Report 108,Pharmacovigilance,Clinical Study Report,2025-09-16,2025-09-30,2025-09-25,approved,1
+DOC-0109,Safety Report 109,Clinical,Safety Report,2025-09-13,2025-10-01,2025-10-02,approved,1
+DOC-0110,Safety Report 110,Clinical,Safety Report,2025-09-11,2025-10-10,2025-09-23,approved,2
+DOC-0111,SOP 111,Pharmacovigilance,SOP,2025-07-30,2025-08-15,2025-08-07,approved,1
+DOC-0112,Protocol 112,Quality,Protocol,2025-08-08,2025-08-26,,in_review,2
+DOC-0113,Safety Report 113,Clinical,Safety Report,2025-10-15,2025-11-05,2025-10-28,approved,1
+DOC-0114,Investigator Brochure 114,CMC,Investigator Brochure,2025-11-28,2025-12-25,2025-12-14,approved,2
+DOC-0115,Label 115,Regulatory Affairs,Label,2025-08-24,2025-09-15,2025-09-02,approved,2
+DOC-0116,Protocol 116,Regulatory Affairs,Protocol,2025-10-13,2025-11-10,2025-10-27,approved,1
+DOC-0117,Investigator Brochure 117,Regulatory Affairs,Investigator Brochure,2025-12-28,2026-01-20,,in_review,2
+DOC-0118,Label 118,Pharmacovigilance,Label,2025-11-28,2025-12-18,2025-12-21,approved,2
+DOC-0119,Clinical Study Report 119,Pharmacovigilance,Clinical Study Report,2025-07-19,2025-08-03,2025-07-30,approved,1
+DOC-0120,Investigator Brochure 120,Medical Writing,Investigator Brochure,2025-10-21,2025-11-07,2025-11-01,approved,1
+DOC-0121,Safety Report 121,Pharmacovigilance,Safety Report,2025-11-16,2025-12-15,2025-12-10,approved,3
+DOC-0122,Investigator Brochure 122,Quality,Investigator Brochure,2025-12-02,2025-12-24,2025-12-12,approved,1
+DOC-0123,Safety Report 123,Medical Writing,Safety Report,2025-07-06,2025-07-28,2025-07-25,approved,1
+DOC-0124,Safety Report 124,CMC,Safety Report,2025-12-14,2026-01-11,,in_review,1
+DOC-0125,Label 125,CMC,Label,2025-11-03,2025-11-19,2025-11-16,approved,1
+DOC-0126,Protocol 126,Quality,Protocol,2025-08-11,2025-09-04,2025-08-25,approved,3
+DOC-0127,Protocol 127,Medical Writing,Protocol,2025-10-25,2025-11-10,2025-11-06,approved,3
+DOC-0128,Protocol 128,Medical Writing,Protocol,2025-12-16,2026-01-13,2025-12-26,approved,1
+DOC-0129,SOP 129,Medical Writing,SOP,2025-12-08,2026-01-05,2025-12-18,approved,1
+DOC-0130,Investigator Brochure 130,Regulatory Affairs,Investigator Brochure,2025-10-21,2025-11-19,2025-11-07,approved,1
+DOC-0131,Label 131,Regulatory Affairs,Label,2025-08-10,2025-09-02,2025-08-25,approved,1
+DOC-0132,Protocol 132,Regulatory Affairs,Protocol,2025-10-27,2025-11-13,2025-11-05,approved,1
+DOC-0133,Investigator Brochure 133,Quality,Investigator Brochure,2025-11-08,2025-11-30,2025-11-22,approved,1
+DOC-0134,SOP 134,Regulatory Affairs,SOP,2025-11-19,2025-12-07,2025-12-05,approved,1
+DOC-0135,Protocol 135,Regulatory Affairs,Protocol,2025-09-09,2025-10-06,2025-09-28,approved,1
+DOC-0136,Investigator Brochure 136,Clinical,Investigator Brochure,2025-09-15,2025-10-14,,in_review,1
+DOC-0137,Investigator Brochure 137,Pharmacovigilance,Investigator Brochure,2025-11-19,2025-12-15,2025-12-09,approved,1
+DOC-0138,Clinical Study Report 138,Quality,Clinical Study Report,2025-11-24,2025-12-20,2025-12-13,approved,3
+DOC-0139,SOP 139,Quality,SOP,2025-12-28,2026-01-23,,in_review,1
+DOC-0140,Clinical Study Report 140,Quality,Clinical Study Report,2025-11-04,2025-11-19,2025-11-20,approved,2
+DOC-0141,Protocol 141,CMC,Protocol,2025-11-12,2025-12-10,2025-11-21,approved,1
+DOC-0142,Clinical Study Report 142,Quality,Clinical Study Report,2025-07-20,2025-08-18,2025-07-31,approved,3
+DOC-0143,Protocol 143,Quality,Protocol,2025-09-23,2025-10-19,,rejected,1
+DOC-0144,Safety Report 144,CMC,Safety Report,2025-07-10,2025-07-26,2025-07-27,approved,1
+DOC-0145,Label 145,Regulatory Affairs,Label,2025-07-24,2025-08-20,,rejected,1
+DOC-0146,SOP 146,Clinical,SOP,2025-08-12,2025-09-04,,in_review,1
+DOC-0147,Investigator Brochure 147,Clinical,Investigator Brochure,2025-09-30,2025-10-25,2025-10-10,approved,1
+DOC-0148,Label 148,Medical Writing,Label,2025-08-16,2025-09-04,2025-09-01,approved,1
+DOC-0149,Label 149,Medical Writing,Label,2025-08-31,2025-09-29,,in_review,3
+DOC-0150,Investigator Brochure 150,CMC,Investigator Brochure,2025-12-18,2026-01-01,,in_review,1
+DOC-0151,Safety Report 151,Quality,Safety Report,2025-08-10,2025-08-26,2025-08-22,approved,1
+DOC-0152,Label 152,Pharmacovigilance,Label,2025-10-17,2025-11-08,2025-11-05,approved,3
+DOC-0153,Protocol 153,CMC,Protocol,2025-08-30,2025-09-25,2025-09-15,approved,1
+DOC-0154,Investigator Brochure 154,Quality,Investigator Brochure,2025-07-06,2025-08-01,2025-07-22,approved,1
+DOC-0155,Protocol 155,Quality,Protocol,2025-12-03,2026-01-01,,in_review,1
+DOC-0156,Safety Report 156,Regulatory Affairs,Safety Report,2025-09-29,2025-10-20,2025-10-15,approved,1
+DOC-0157,Label 157,Quality,Label,2025-12-22,2026-01-09,,in_review,1
+DOC-0158,SOP 158,Pharmacovigilance,SOP,2025-07-09,2025-08-03,2025-07-17,approved,1
+DOC-0159,Label 159,Pharmacovigilance,Label,2025-10-15,2025-11-03,2025-11-11,approved,1
+DOC-0160,Safety Report 160,Pharmacovigilance,Safety Report,2025-11-06,2025-11-28,,in_review,1
+DOC-0161,Investigator Brochure 161,CMC,Investigator Brochure,2025-09-25,2025-10-12,2025-10-03,approved,2
+DOC-0162,Label 162,Quality,Label,2025-12-20,2026-01-15,,rejected,2
+DOC-0163,Protocol 163,CMC,Protocol,2025-09-06,2025-09-23,2025-09-23,approved,1
+DOC-0164,Safety Report 164,Pharmacovigilance,Safety Report,2025-10-06,2025-10-31,2025-10-24,approved,1
+DOC-0165,Safety Report 165,Medical Writing,Safety Report,2025-09-22,2025-10-13,2025-10-09,approved,1
+DOC-0166,Investigator Brochure 166,Quality,Investigator Brochure,2025-12-14,2026-01-10,2025-12-21,approved,1
+DOC-0167,SOP 167,Pharmacovigilance,SOP,2025-07-30,2025-08-16,2025-08-14,approved,3
+DOC-0168,Label 168,Pharmacovigilance,Label,2025-12-26,2026-01-22,,in_review,3
+DOC-0169,Protocol 169,Quality,Protocol,2025-11-03,2025-11-30,,in_review,3
+DOC-0170,SOP 170,Regulatory Affairs,SOP,2025-10-22,2025-11-12,,in_review,1
+DOC-0171,Safety Report 171,Pharmacovigilance,Safety Report,2025-12-13,2026-01-07,,in_review,2
+DOC-0172,Protocol 172,CMC,Protocol,2025-12-17,2026-01-06,,in_review,1
+DOC-0173,Investigator Brochure 173,Clinical,Investigator Brochure,2025-09-01,2025-09-19,2025-09-11,approved,2
+DOC-0174,Clinical Study Report 174,Medical Writing,Clinical Study Report,2025-08-29,2025-09-22,2025-09-17,approved,1
+DOC-0175,Investigator Brochure 175,Clinical,Investigator Brochure,2025-08-07,2025-08-25,2025-08-26,approved,2
+DOC-0176,Protocol 176,Regulatory Affairs,Protocol,2025-09-30,2025-10-21,2025-10-07,approved,2
+DOC-0177,Label 177,Regulatory Affairs,Label,2025-10-16,2025-11-15,2025-10-24,approved,1
+DOC-0178,Safety Report 178,Pharmacovigilance,Safety Report,2025-11-29,2025-12-16,2025-12-17,approved,1
+DOC-0179,Label 179,Clinical,Label,2025-12-16,2026-01-15,,in_review,1
+DOC-0180,SOP 180,Clinical,SOP,2025-10-11,2025-11-07,2025-10-25,approved,1
+DOC-0181,Protocol 181,CMC,Protocol,2025-07-21,2025-08-14,2025-07-29,approved,3
+DOC-0182,Safety Report 182,CMC,Safety Report,2025-11-13,2025-12-06,2025-11-29,approved,1
+DOC-0183,Protocol 183,Quality,Protocol,2025-12-15,2026-01-04,2025-12-25,approved,3
+DOC-0184,SOP 184,CMC,SOP,2025-07-25,2025-08-18,2025-08-11,approved,1
+DOC-0185,Label 185,Regulatory Affairs,Label,2025-10-30,2025-11-15,2025-11-07,approved,2
+DOC-0186,Label 186,Quality,Label,2025-10-04,2025-10-22,2025-10-20,approved,1
+DOC-0187,Investigator Brochure 187,Medical Writing,Investigator Brochure,2025-12-19,2026-01-05,,in_review,1
+DOC-0188,Label 188,CMC,Label,2025-07-14,2025-08-06,2025-07-26,approved,2
+DOC-0189,Label 189,Regulatory Affairs,Label,2025-11-01,2025-11-22,,in_review,1
+DOC-0190,Protocol 190,Pharmacovigilance,Protocol,2025-09-10,2025-10-01,,in_review,1
+DOC-0191,Safety Report 191,Medical Writing,Safety Report,2025-12-20,2026-01-03,,in_review,1
+DOC-0192,Protocol 192,Pharmacovigilance,Protocol,2025-08-16,2025-09-07,2025-08-27,approved,1
+DOC-0193,Protocol 193,Pharmacovigilance,Protocol,2025-08-16,2025-09-03,2025-08-29,approved,2
+DOC-0194,Label 194,Clinical,Label,2025-11-13,2025-12-03,2025-11-27,approved,1
+DOC-0195,Investigator Brochure 195,Pharmacovigilance,Investigator Brochure,2025-09-22,2025-10-08,,in_review,2
+DOC-0196,Protocol 196,Quality,Protocol,2025-09-08,2025-10-06,2025-09-22,approved,1
+DOC-0197,Investigator Brochure 197,CMC,Investigator Brochure,2025-08-25,2025-09-24,2025-09-07,approved,3
+DOC-0198,Label 198,Medical Writing,Label,2025-09-17,2025-10-02,2025-10-03,approved,2
+DOC-0199,Clinical Study Report 199,Pharmacovigilance,Clinical Study Report,2025-08-05,2025-08-27,2025-08-13,approved,3
+DOC-0200,Clinical Study Report 200,Regulatory Affairs,Clinical Study Report,2025-10-06,2025-10-27,2025-10-26,approved,1
+DOC-0201,Protocol 201,Pharmacovigilance,Protocol,2025-10-10,2025-10-25,2025-11-01,approved,1
+DOC-0202,Safety Report 202,Pharmacovigilance,Safety Report,2025-10-18,2025-11-13,2025-11-08,approved,1
+DOC-0203,Protocol 203,CMC,Protocol,2025-09-22,2025-10-11,,in_review,1
+DOC-0204,Investigator Brochure 204,Quality,Investigator Brochure,2025-07-23,2025-08-19,,in_review,3
+DOC-0205,Protocol 205,Medical Writing,Protocol,2025-10-10,2025-11-02,2025-10-20,approved,1
+DOC-0206,Protocol 206,Regulatory Affairs,Protocol,2025-11-08,2025-11-25,2025-11-18,approved,1
+DOC-0207,Investigator Brochure 207,Pharmacovigilance,Investigator Brochure,2025-12-13,2025-12-31,2025-12-30,approved,1
+DOC-0208,Safety Report 208,Regulatory Affairs,Safety Report,2025-08-09,2025-08-25,2025-08-28,approved,1
+DOC-0209,Safety Report 209,CMC,Safety Report,2025-11-26,2025-12-24,2025-12-12,approved,1
+DOC-0210,Investigator Brochure 210,Medical Writing,Investigator Brochure,2025-12-08,2026-01-01,2025-12-16,approved,1
+DOC-0211,Investigator Brochure 211,Quality,Investigator Brochure,2025-09-09,2025-09-24,2025-09-17,approved,3
+DOC-0212,Protocol 212,Clinical,Protocol,2025-10-03,2025-10-26,2025-10-23,approved,1
+DOC-0213,Safety Report 213,Clinical,Safety Report,2025-11-30,2025-12-30,2025-12-16,approved,1
+DOC-0214,Protocol 214,Quality,Protocol,2025-10-24,2025-11-13,2025-11-07,approved,2
+DOC-0215,Protocol 215,CMC,Protocol,2025-09-26,2025-10-12,2025-10-05,approved,3
+DOC-0216,Safety Report 216,CMC,Safety Report,2025-11-11,2025-11-30,2025-11-22,approved,1
+DOC-0217,Label 217,Pharmacovigilance,Label,2025-12-01,2025-12-16,2025-12-26,approved,1
+DOC-0218,Protocol 218,Pharmacovigilance,Protocol,2025-11-20,2025-12-16,2025-12-16,approved,1
+DOC-0219,Clinical Study Report 219,Medical Writing,Clinical Study Report,2025-09-24,2025-10-10,2025-10-03,approved,1
+DOC-0220,Label 220,Pharmacovigilance,Label,2025-12-26,2026-01-21,,in_review,1
+DOC-0221,Safety Report 221,Pharmacovigilance,Safety Report,2025-10-05,2025-10-29,,in_review,1
+DOC-0222,Label 222,Quality,Label,2025-11-12,2025-11-28,2025-11-25,approved,2
+DOC-0223,Investigator Brochure 223,Pharmacovigilance,Investigator Brochure,2025-08-16,2025-09-05,2025-09-04,approved,1
+DOC-0224,Clinical Study Report 224,Regulatory Affairs,Clinical Study Report,2025-08-09,2025-08-25,2025-08-28,approved,2
+DOC-0225,Investigator Brochure 225,Quality,Investigator Brochure,2025-12-06,2025-12-24,2025-12-15,approved,2
+DOC-0226,SOP 226,Quality,SOP,2025-07-12,2025-08-08,2025-07-30,approved,3
+DOC-0227,Investigator Brochure 227,Medical Writing,Investigator Brochure,2025-10-23,2025-11-13,2025-11-03,approved,1
+DOC-0228,Clinical Study Report 228,CMC,Clinical Study Report,2025-10-03,2025-10-31,2025-10-14,approved,1
+DOC-0229,Safety Report 229,Medical Writing,Safety Report,2025-10-16,2025-11-04,,in_review,1
+DOC-0230,Protocol 230,Pharmacovigilance,Protocol,2025-12-12,2026-01-10,,in_review,1
+DOC-0231,Safety Report 231,Quality,Safety Report,2025-08-01,2025-08-24,2025-08-10,approved,2
+DOC-0232,Protocol 232,CMC,Protocol,2025-08-26,2025-09-23,,in_review,1
+DOC-0233,Safety Report 233,CMC,Safety Report,2025-10-04,2025-10-25,2025-10-12,approved,1
+DOC-0234,Investigator Brochure 234,Clinical,Investigator Brochure,2025-07-26,2025-08-19,2025-08-04,approved,3
+DOC-0235,Clinical Study Report 235,Quality,Clinical Study Report,2025-12-28,2026-01-26,,in_review,1
+DOC-0236,Investigator Brochure 236,Clinical,Investigator Brochure,2025-08-25,2025-09-12,2025-09-12,approved,1
+DOC-0237,Protocol 237,CMC,Protocol,2025-09-12,2025-10-03,2025-09-19,approved,3
+DOC-0238,Protocol 238,Clinical,Protocol,2025-11-05,2025-11-19,2025-11-21,approved,2
+DOC-0239,SOP 239,Pharmacovigilance,SOP,2025-07-01,2025-07-26,2025-07-14,approved,2
+DOC-0240,Investigator Brochure 240,Medical Writing,Investigator Brochure,2025-07-18,2025-08-17,2025-08-06,approved,1
+DOC-0241,Protocol 241,Medical Writing,Protocol,2025-10-08,2025-11-06,2025-10-21,approved,1
+DOC-0242,Label 242,Pharmacovigilance,Label,2025-07-05,2025-07-30,2025-07-17,approved,2
+DOC-0243,Label 243,Medical Writing,Label,2025-09-24,2025-10-12,2025-10-09,approved,1
+DOC-0244,Clinical Study Report 244,Quality,Clinical Study Report,2025-12-23,2026-01-20,,rejected,1
+DOC-0245,Protocol 245,Regulatory Affairs,Protocol,2025-12-31,2026-01-28,,in_review,2
+DOC-0246,Investigator Brochure 246,Clinical,Investigator Brochure,2025-09-18,2025-10-18,2025-10-08,approved,1
+DOC-0247,Protocol 247,Pharmacovigilance,Protocol,2025-12-13,2026-01-02,,in_review,1
+DOC-0248,Investigator Brochure 248,Quality,Investigator Brochure,2025-09-08,2025-09-25,2025-09-21,approved,1
+DOC-0249,SOP 249,Quality,SOP,2025-10-07,2025-10-31,,rejected,1
+DOC-0250,Safety Report 250,Pharmacovigilance,Safety Report,2025-09-07,2025-09-23,2025-09-15,approved,1
+DOC-0251,Safety Report 251,Regulatory Affairs,Safety Report,2025-09-14,2025-10-08,2025-09-26,approved,1
+DOC-0252,SOP 252,Pharmacovigilance,SOP,2025-12-02,2025-12-29,2025-12-24,approved,1
+DOC-0253,Label 253,Clinical,Label,2025-09-29,2025-10-26,2025-10-18,approved,1
+DOC-0254,Label 254,Clinical,Label,2025-12-11,2026-01-06,2025-12-30,approved,1
+DOC-0255,Protocol 255,Regulatory Affairs,Protocol,2025-08-06,2025-09-03,2025-08-14,approved,3
+DOC-0256,SOP 256,Pharmacovigilance,SOP,2025-11-23,2025-12-08,2025-12-18,approved,1
+DOC-0257,Investigator Brochure 257,Pharmacovigilance,Investigator Brochure,2025-10-22,2025-11-07,2025-11-14,approved,1
+DOC-0258,Label 258,Pharmacovigilance,Label,2025-09-10,2025-10-01,,rejected,1
+DOC-0259,Safety Report 259,CMC,Safety Report,2025-10-08,2025-10-25,2025-10-19,approved,1
+DOC-0260,Safety Report 260,Regulatory Affairs,Safety Report,2025-09-12,2025-10-11,2025-09-21,approved,1
+DOC-0261,Clinical Study Report 261,CMC,Clinical Study Report,2025-12-30,2026-01-27,,rejected,1
+DOC-0262,Label 262,Pharmacovigilance,Label,2025-09-27,2025-10-13,2025-10-08,approved,1
+DOC-0263,Label 263,Regulatory Affairs,Label,2025-12-29,2026-01-17,,in_review,2
+DOC-0264,Clinical Study Report 264,Regulatory Affairs,Clinical Study Report,2025-11-04,2025-11-18,2025-11-20,approved,1
+DOC-0265,Clinical Study Report 265,Medical Writing,Clinical Study Report,2025-12-04,2025-12-20,2025-12-17,approved,1
+DOC-0266,SOP 266,Quality,SOP,2025-11-12,2025-12-09,2025-12-02,approved,2
+DOC-0267,Label 267,Pharmacovigilance,Label,2025-07-19,2025-08-16,2025-08-03,approved,1
+DOC-0268,Label 268,Medical Writing,Label,2025-11-28,2025-12-17,2025-12-07,approved,1
+DOC-0269,Protocol 269,Clinical,Protocol,2025-11-10,2025-11-28,2025-11-19,approved,1
+DOC-0270,Clinical Study Report 270,Quality,Clinical Study Report,2025-09-27,2025-10-27,,in_review,2
+DOC-0271,Safety Report 271,Quality,Safety Report,2025-09-09,2025-09-27,2025-09-25,approved,2
+DOC-0272,Safety Report 272,Medical Writing,Safety Report,2025-08-09,2025-08-28,2025-08-27,approved,1
+DOC-0273,Safety Report 273,Pharmacovigilance,Safety Report,2025-07-11,2025-07-25,2025-07-28,approved,1
+DOC-0274,Label 274,Pharmacovigilance,Label,2025-08-23,2025-09-19,2025-08-30,approved,1
+DOC-0275,Safety Report 275,Quality,Safety Report,2025-09-13,2025-10-06,2025-10-02,approved,1
+DOC-0276,Investigator Brochure 276,CMC,Investigator Brochure,2025-10-25,2025-11-10,2025-11-03,approved,1
+DOC-0277,SOP 277,CMC,SOP,2025-08-22,2025-09-15,2025-09-03,approved,1
+DOC-0278,Label 278,Pharmacovigilance,Label,2025-09-27,2025-10-23,2025-10-09,approved,1
+DOC-0279,Investigator Brochure 279,Clinical,Investigator Brochure,2025-08-31,2025-09-28,2025-09-14,approved,2
+DOC-0280,Investigator Brochure 280,Clinical,Investigator Brochure,2025-10-07,2025-11-03,2025-10-27,approved,1
+DOC-0281,Safety Report 281,Pharmacovigilance,Safety Report,2025-09-19,2025-10-09,2025-10-03,approved,1
+DOC-0282,SOP 282,CMC,SOP,2025-09-17,2025-10-16,2025-09-30,approved,1
+DOC-0283,Clinical Study Report 283,Regulatory Affairs,Clinical Study Report,2025-11-27,2025-12-22,2025-12-08,approved,1
+DOC-0284,Label 284,Quality,Label,2025-10-29,2025-11-21,2025-11-18,approved,2
+DOC-0285,Label 285,Pharmacovigilance,Label,2025-10-02,2025-10-28,2025-10-23,approved,2
+DOC-0286,Safety Report 286,Pharmacovigilance,Safety Report,2025-09-12,2025-09-28,2025-09-26,approved,1
+DOC-0287,Safety Report 287,Pharmacovigilance,Safety Report,2025-12-22,2026-01-08,,in_review,1
+DOC-0288,Safety Report 288,Pharmacovigilance,Safety Report,2025-10-02,2025-10-20,2025-10-25,approved,1
+DOC-0289,Protocol 289,Clinical,Protocol,2025-07-10,2025-07-28,2025-07-29,approved,1
+DOC-0290,Clinical Study Report 290,CMC,Clinical Study Report,2025-12-03,2026-01-02,2025-12-19,approved,1
+DOC-0291,Safety Report 291,CMC,Safety Report,2025-09-15,2025-10-09,2025-09-30,approved,1
+DOC-0292,Safety Report 292,Quality,Safety Report,2025-09-15,2025-10-14,,in_review,2
+DOC-0293,Safety Report 293,CMC,Safety Report,2025-09-17,2025-10-01,2025-09-28,approved,1
+DOC-0294,Safety Report 294,Medical Writing,Safety Report,2025-08-28,2025-09-12,2025-09-06,approved,1
+DOC-0295,Safety Report 295,Quality,Safety Report,2025-10-06,2025-10-24,,in_review,2
+DOC-0296,Protocol 296,Regulatory Affairs,Protocol,2025-10-21,2025-11-14,2025-11-03,approved,1
+DOC-0297,Safety Report 297,CMC,Safety Report,2025-12-04,2026-01-02,,in_review,1
+DOC-0298,Clinical Study Report 298,Quality,Clinical Study Report,2025-11-10,2025-11-30,2025-11-27,approved,3
+DOC-0299,Clinical Study Report 299,Pharmacovigilance,Clinical Study Report,2025-10-26,2025-11-19,2025-11-20,approved,1
+DOC-0300,Label 300,Quality,Label,2025-12-12,2026-01-03,2025-12-22,approved,1
+DOC-0301,Safety Report 301,Pharmacovigilance,Safety Report,2025-09-15,2025-10-06,,in_review,1
+DOC-0302,Clinical Study Report 302,Quality,Clinical Study Report,2025-12-24,2026-01-22,,in_review,3
+DOC-0303,Protocol 303,Pharmacovigilance,Protocol,2025-11-24,2025-12-20,,in_review,1
+DOC-0304,Investigator Brochure 304,Regulatory Affairs,Investigator Brochure,2025-07-11,2025-08-03,,rejected,1
+DOC-0305,Label 305,CMC,Label,2025-09-04,2025-10-03,2025-09-24,approved,1
+DOC-0306,Label 306,Medical Writing,Label,2025-09-08,2025-09-26,2025-09-26,approved,1
+DOC-0307,Protocol 307,Regulatory Affairs,Protocol,2025-12-19,2026-01-18,2025-12-29,approved,3
+DOC-0308,Label 308,Pharmacovigilance,Label,2025-10-29,2025-11-15,2025-11-15,approved,2
+DOC-0309,Label 309,CMC,Label,2025-10-30,2025-11-28,2025-11-18,approved,1
+DOC-0310,Investigator Brochure 310,Pharmacovigilance,Investigator Brochure,2025-12-13,2025-12-28,,in_review,1
+DOC-0311,Safety Report 311,Regulatory Affairs,Safety Report,2025-07-10,2025-07-29,2025-07-30,approved,2
+DOC-0312,SOP 312,CMC,SOP,2025-08-17,2025-09-09,,in_review,1
+DOC-0313,Protocol 313,Medical Writing,Protocol,2025-09-24,2025-10-17,2025-10-11,approved,1
+DOC-0314,Clinical Study Report 314,CMC,Clinical Study Report,2025-11-07,2025-12-05,2025-11-26,approved,2
+DOC-0315,SOP 315,Quality,SOP,2025-12-13,2026-01-04,2025-12-20,approved,1
+DOC-0316,Safety Report 316,Pharmacovigilance,Safety Report,2025-12-20,2026-01-09,,in_review,1
+DOC-0317,SOP 317,CMC,SOP,2025-11-09,2025-12-03,2025-11-26,approved,2
+DOC-0318,Investigator Brochure 318,CMC,Investigator Brochure,2025-09-02,2025-09-16,2025-09-12,approved,1
+DOC-0319,Investigator Brochure 319,Pharmacovigilance,Investigator Brochure,2025-09-16,2025-09-30,2025-09-28,approved,1
+DOC-0320,Label 320,Clinical,Label,2025-07-31,2025-08-28,2025-08-13,approved,1
+DOC-0321,Investigator Brochure 321,Quality,Investigator Brochure,2025-12-24,2026-01-10,,in_review,2
+DOC-0322,Clinical Study Report 322,Regulatory Affairs,Clinical Study Report,2025-10-31,2025-11-18,2025-11-16,approved,1
+DOC-0323,Safety Report 323,Quality,Safety Report,2025-10-29,2025-11-18,2025-11-15,approved,1
+DOC-0324,Safety Report 324,Clinical,Safety Report,2025-10-23,2025-11-22,2025-10-31,approved,1
+DOC-0325,Protocol 325,Clinical,Protocol,2025-11-18,2025-12-18,2025-12-03,approved,3
+DOC-0326,SOP 326,Medical Writing,SOP,2025-07-30,2025-08-19,2025-08-13,approved,3
+DOC-0327,SOP 327,Clinical,SOP,2025-08-03,2025-09-02,2025-08-19,approved,3
+DOC-0328,Investigator Brochure 328,Quality,Investigator Brochure,2025-07-06,2025-08-01,2025-07-13,approved,1
+DOC-0329,Protocol 329,Medical Writing,Protocol,2025-07-12,2025-08-08,2025-07-20,approved,1
+DOC-0330,Protocol 330,Clinical,Protocol,2025-10-29,2025-11-13,2025-11-07,approved,1
+DOC-0331,Label 331,Quality,Label,2025-12-13,2026-01-09,2025-12-26,approved,3
+DOC-0332,Protocol 332,CMC,Protocol,2025-12-22,2026-01-09,,in_review,3
+DOC-0333,Clinical Study Report 333,Medical Writing,Clinical Study Report,2025-08-27,2025-09-10,2025-09-07,approved,1
+DOC-0334,Safety Report 334,Quality,Safety Report,2025-10-17,2025-11-12,,in_review,2
+DOC-0335,Clinical Study Report 335,Pharmacovigilance,Clinical Study Report,2025-07-29,2025-08-13,,in_review,1
+DOC-0336,Clinical Study Report 336,Clinical,Clinical Study Report,2025-08-22,2025-09-07,2025-08-29,approved,1
+DOC-0337,Label 337,Quality,Label,2025-07-13,2025-08-03,2025-07-26,approved,2
+DOC-0338,Clinical Study Report 338,Clinical,Clinical Study Report,2025-11-06,2025-11-29,2025-11-24,approved,1
+DOC-0339,Safety Report 339,Medical Writing,Safety Report,2025-12-20,2026-01-13,2025-12-29,approved,1
+DOC-0340,Clinical Study Report 340,Medical Writing,Clinical Study Report,2025-10-14,2025-11-06,2025-10-29,approved,1
+DOC-0341,Clinical Study Report 341,Quality,Clinical Study Report,2025-12-08,2026-01-04,2025-12-15,approved,1
+DOC-0342,Label 342,Quality,Label,2025-10-06,2025-11-05,2025-10-19,approved,3
+DOC-0343,Clinical Study Report 343,CMC,Clinical Study Report,2025-11-15,2025-12-14,2025-11-25,approved,1
+DOC-0344,Clinical Study Report 344,Quality,Clinical Study Report,2025-10-27,2025-11-11,2025-11-09,approved,2
+DOC-0345,Clinical Study Report 345,CMC,Clinical Study Report,2025-09-04,2025-09-24,2025-09-12,approved,1
+DOC-0346,Protocol 346,Pharmacovigilance,Protocol,2025-11-15,2025-12-05,2025-12-06,approved,1
+DOC-0347,Protocol 347,Medical Writing,Protocol,2025-07-19,2025-08-08,,in_review,1
+DOC-0348,Clinical Study Report 348,Medical Writing,Clinical Study Report,2025-10-31,2025-11-20,,in_review,1
+DOC-0349,Clinical Study Report 349,Clinical,Clinical Study Report,2025-08-18,2025-09-04,2025-09-06,approved,1
+DOC-0350,Label 350,Regulatory Affairs,Label,2025-12-02,2025-12-22,2025-12-12,approved,1
+DOC-0351,SOP 351,Pharmacovigilance,SOP,2025-10-28,2025-11-22,2025-11-17,approved,1
+DOC-0352,SOP 352,CMC,SOP,2025-07-26,2025-08-24,2025-08-07,approved,1
+DOC-0353,Investigator Brochure 353,Pharmacovigilance,Investigator Brochure,2025-10-14,2025-10-29,2025-11-01,approved,1
+DOC-0354,Investigator Brochure 354,Clinical,Investigator Brochure,2025-11-19,2025-12-16,2025-11-29,approved,1
+DOC-0355,Safety Report 355,CMC,Safety Report,2025-09-01,2025-09-30,2025-09-18,approved,1
+DOC-0356,Label 356,CMC,Label,2025-12-12,2026-01-10,2025-12-30,approved,1
+DOC-0357,Clinical Study Report 357,Regulatory Affairs,Clinical Study Report,2025-11-17,2025-12-16,2025-12-02,approved,1
+DOC-0358,Safety Report 358,Clinical,Safety Report,2025-07-09,2025-07-25,,in_review,2
+DOC-0359,Clinical Study Report 359,CMC,Clinical Study Report,2025-12-09,2025-12-30,2025-12-18,approved,3
+DOC-0360,Protocol 360,Pharmacovigilance,Protocol,2025-12-06,2026-01-04,2025-12-21,approved,3
+DOC-0361,Protocol 361,Clinical,Protocol,2025-11-13,2025-12-05,2025-11-24,approved,3
+DOC-0362,Protocol 362,Regulatory Affairs,Protocol,2025-07-25,2025-08-24,2025-08-04,approved,1
+DOC-0363,Investigator Brochure 363,Pharmacovigilance,Investigator Brochure,2025-09-07,2025-10-03,2025-09-20,approved,1
+DOC-0364,Label 364,Regulatory Affairs,Label,2025-08-27,2025-09-19,2025-09-16,approved,2
+DOC-0365,SOP 365,Clinical,SOP,2025-10-06,2025-11-01,2025-10-13,approved,1
+DOC-0366,Clinical Study Report 366,Quality,Clinical Study Report,2025-07-22,2025-08-20,,in_review,1
+DOC-0367,Protocol 367,Medical Writing,Protocol,2025-11-13,2025-11-28,2025-12-03,approved,1
+DOC-0368,SOP 368,Medical Writing,SOP,2025-09-08,2025-09-23,,in_review,1
+DOC-0369,Safety Report 369,Medical Writing,Safety Report,2025-12-16,2025-12-31,,in_review,1
+DOC-0370,Safety Report 370,Regulatory Affairs,Safety Report,2025-08-06,2025-09-01,,in_review,2
+DOC-0371,SOP 371,Medical Writing,SOP,2025-12-21,2026-01-14,,in_review,2
+DOC-0372,Label 372,Medical Writing,Label,2025-09-27,2025-10-12,2025-10-07,approved,1
+DOC-0373,Safety Report 373,Pharmacovigilance,Safety Report,2025-12-05,2025-12-31,,rejected,3
+DOC-0374,SOP 374,CMC,SOP,2025-08-28,2025-09-22,2025-09-10,approved,1
+DOC-0375,Safety Report 375,Quality,Safety Report,2025-12-17,2026-01-12,,in_review,2
+DOC-0376,Protocol 376,Quality,Protocol,2025-07-22,2025-08-13,2025-08-09,approved,1
+DOC-0377,Label 377,Regulatory Affairs,Label,2025-10-08,2025-11-01,2025-10-16,approved,3
+DOC-0378,Investigator Brochure 378,CMC,Investigator Brochure,2025-09-08,2025-09-25,2025-09-17,approved,1
+DOC-0379,Safety Report 379,Medical Writing,Safety Report,2025-11-09,2025-12-06,2025-11-17,approved,1
+DOC-0380,Safety Report 380,Clinical,Safety Report,2025-12-01,2025-12-25,,in_review,1
+DOC-0381,Protocol 381,CMC,Protocol,2025-11-21,2025-12-12,2025-11-30,approved,1
+DOC-0382,Clinical Study Report 382,Regulatory Affairs,Clinical Study Report,2025-09-07,2025-09-30,2025-09-16,approved,3
+DOC-0383,SOP 383,Pharmacovigilance,SOP,2025-09-15,2025-10-14,2025-09-27,approved,1
+DOC-0384,Label 384,Regulatory Affairs,Label,2025-12-08,2026-01-06,2025-12-18,approved,1
+DOC-0385,Investigator Brochure 385,Regulatory Affairs,Investigator Brochure,2025-07-02,2025-07-28,2025-07-18,approved,1
+DOC-0386,SOP 386,Pharmacovigilance,SOP,2025-09-24,2025-10-21,,in_review,1
+DOC-0387,Clinical Study Report 387,Medical Writing,Clinical Study Report,2025-09-15,2025-10-09,2025-10-03,approved,3
+DOC-0388,SOP 388,Regulatory Affairs,SOP,2025-09-20,2025-10-13,2025-10-07,approved,1
+DOC-0389,Clinical Study Report 389,Medical Writing,Clinical Study Report,2025-09-22,2025-10-18,2025-10-11,approved,1
+DOC-0390,Safety Report 390,Clinical,Safety Report,2025-08-21,2025-09-09,2025-09-05,approved,3
+DOC-0391,Clinical Study Report 391,Quality,Clinical Study Report,2025-10-21,2025-11-13,,in_review,1
+DOC-0392,Label 392,CMC,Label,2025-11-05,2025-11-23,2025-11-15,approved,1
+DOC-0393,Label 393,Regulatory Affairs,Label,2025-10-17,2025-11-12,2025-11-02,approved,1
+DOC-0394,Safety Report 394,CMC,Safety Report,2025-11-07,2025-12-04,2025-11-26,approved,1
+DOC-0395,Safety Report 395,Quality,Safety Report,2025-11-30,2025-12-16,2025-12-10,approved,1
+DOC-0396,Clinical Study Report 396,Pharmacovigilance,Clinical Study Report,2025-12-13,2025-12-28,,in_review,1
+DOC-0397,Investigator Brochure 397,CMC,Investigator Brochure,2025-10-19,2025-11-05,2025-10-30,approved,2
+DOC-0398,Investigator Brochure 398,CMC,Investigator Brochure,2025-10-09,2025-11-06,2025-10-25,approved,1
+DOC-0399,Investigator Brochure 399,Regulatory Affairs,Investigator Brochure,2025-07-07,2025-08-05,2025-07-20,approved,1
+DOC-0400,Protocol 400,Clinical,Protocol,2025-08-06,2025-08-31,2025-08-20,approved,1

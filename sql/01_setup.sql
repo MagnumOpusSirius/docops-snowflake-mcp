@@ -1,0 +1,42 @@
+-- One-time setup. Safe to re-run: every statement is idempotent.
+-- Run as ACCOUNTADMIN in a Snowflake worksheet with "Run All".
+
+USE ROLE ACCOUNTADMIN;
+
+-- Smallest warehouse. It suspends after 60s idle so it doesn't burn credits.
+CREATE WAREHOUSE IF NOT EXISTS DOCOPS_WH WAREHOUSE_SIZE = XSMALL AUTO_SUSPEND = 60
+  AUTO_RESUME = TRUE INITIALLY_SUSPENDED = TRUE;
+CREATE DATABASE IF NOT EXISTS DOCOPS;
+CREATE SCHEMA IF NOT EXISTS DOCOPS.CORE;
+
+CREATE TABLE IF NOT EXISTS DOCOPS.CORE.DOCUMENTS (
+  doc_id        STRING,
+  title         STRING,
+  department    STRING,
+  doc_type      STRING,
+  submitted_at  DATE,
+  due_date      DATE,
+  approved_at   DATE,      -- NULL if not approved yet
+  status        STRING,    -- approved | in_review | rejected
+  review_cycles INT
+);
+
+-- Read-only role for the MCP server: USAGE + SELECT, no write privileges at all.
+CREATE ROLE IF NOT EXISTS DOCOPS_READER;
+GRANT USAGE ON WAREHOUSE DOCOPS_WH TO ROLE DOCOPS_READER;
+GRANT USAGE ON DATABASE DOCOPS TO ROLE DOCOPS_READER;
+GRANT USAGE ON SCHEMA DOCOPS.CORE TO ROLE DOCOPS_READER;
+GRANT SELECT ON ALL TABLES IN SCHEMA DOCOPS.CORE TO ROLE DOCOPS_READER;
+GRANT SELECT ON FUTURE TABLES IN SCHEMA DOCOPS.CORE TO ROLE DOCOPS_READER;
+GRANT SELECT ON ALL VIEWS IN SCHEMA DOCOPS.CORE TO ROLE DOCOPS_READER;
+GRANT SELECT ON FUTURE VIEWS IN SCHEMA DOCOPS.CORE TO ROLE DOCOPS_READER;
+
+-- Service user for the server. No password: key-pair auth only.
+-- No secondary roles: it can only ever act as DOCOPS_READER.
+CREATE USER IF NOT EXISTS MCP_SVC TYPE = SERVICE
+  DEFAULT_ROLE = DOCOPS_READER DEFAULT_WAREHOUSE = DOCOPS_WH;
+ALTER USER MCP_SVC SET DEFAULT_SECONDARY_ROLES = ();
+GRANT ROLE DOCOPS_READER TO USER MCP_SVC;
+
+-- Then register the public key (see README):
+-- ALTER USER MCP_SVC SET RSA_PUBLIC_KEY = '<contents of keys/rsa_key.pub without header/footer>';

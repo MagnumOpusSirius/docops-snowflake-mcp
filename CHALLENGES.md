@@ -27,7 +27,7 @@ Write each entry as problem, cause, fix and how it was verified.
 - **Problem:** after a Q3-vs-Q4 comparison, the agent listed only Q4 overdue documents as the most urgent. Q3 documents still in review were far more overdue (up to 148 days), and it had to correct itself in the next answer.
 - **Cause:** the `get_overdue_documents` description never said that leaving out `quarter` is right for escalation questions. The model carried the quarter over from the earlier context.
 - **Fix:** added that guidance to the tool description. It's a tool-design fix, not a prompt fix.
-- **Verified:** (rerun "Which Pharmacovigilance documents should we escalate first?" in a fresh session and check the first call omits quarter)
+- **Verified:** in a fresh session the same question produced a single call with no quarter. DOC-0023 (148 days, Q3) ranked first, and no self-correction was needed.
 
 ## 2026-12-07: Defining "overdue" correctly
 - **Problem:** `AVG(IFF(is_overdue, 1, 0))` counts rejected documents as "not overdue", which quietly lowers the rate.

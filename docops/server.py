@@ -62,8 +62,9 @@ def build_server(db: Database, audit_path: Path | None = AUDIT_FILE) -> Server:
                 raise ToolError("Invalid arguments: " + "; ".join(problems))
             # The Snowflake connector blocks, so run it in a thread to keep the event loop free.
             output = await asyncio.to_thread(tool.handler, db, args)
-            record.update(ok=True, rows=len(output.get("by_department") or output.get("departments")
-                                              or output.get("documents") or []))
+            listed = next((output[k] for k in ("by_department", "departments", "documents", "kpis")
+                           if output.get(k)), [])
+            record.update(ok=True, rows=len(listed))
             return _text(json.dumps(output, default=str))
         except ToolError as exc:  # the model can fix this, so tell it exactly what was wrong
             record.update(ok=False, error=str(exc))

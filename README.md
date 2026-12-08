@@ -60,9 +60,21 @@ Snowflake: DOCUMENTS → DOCUMENT_STATUS (row-level rules) → KPI_BY_DEPT_QUART
 
 | Tool | Answers |
 |---|---|
-| `get_kpi_summary(quarter, department?)` | How did we do in a quarter, overall and by department? |
+| `list_kpis()` | What does each KPI mean, and is higher or lower better? |
+| `get_kpi_summary(quarter, department?)` | How did we do in a quarter, company-wide and by department? |
 | `compare_quarters(quarter_a, quarter_b, department?)` | What changed between two quarters, and where most? |
 | `get_overdue_documents(department, quarter?, limit?)` | Which specific documents are overdue? Used as evidence. |
+
+### The 15 KPIs
+
+| Group | KPIs |
+|---|---|
+| Volume and flow | documents, approved, rejected, open_documents, stuck_documents (open and past due), pct_closed |
+| Speed | avg, median and p90 approval days |
+| Timeliness | pct_overdue, avg_days_overdue |
+| Quality | pct_multi_cycle, avg_review_cycles, first_pass_yield, pct_rejected |
+
+All formulas live in `sql/02_views.sql`. `GROUPING SETS` produces the per-department rows and the "All departments" row in one pass, so company-wide numbers use exactly the same formulas. `pct_closed` tells the agent how mature a quarter is before it trusts that quarter's speed KPIs. A test fails if the Python KPI catalog and the view's columns ever disagree.
 
 ## Run it
 
